@@ -19,6 +19,11 @@ func NewLinkedList() LinkedList {
 func (ll *LinkedList) PushFront(value int) {
 	newHead := &listNode{value: value}
 
+	// you can remove this condition using dummy
+	// nodes, for this you can ask the AI to
+	// rewrite this code using dummy nodes, but
+	// this solution was written for ease of understanding
+
 	if ll.head == nil {
 		ll.head = newHead
 		ll.tail = newHead
@@ -33,6 +38,11 @@ func (ll *LinkedList) PushFront(value int) {
 
 func (ll *LinkedList) PushBack(value int) {
 	newTail := &listNode{value: value}
+
+	// you can remove this condition using dummy
+	// nodes, for this you can ask the AI to
+	// rewrite this code using dummy nodes, but
+	// this solution was written for ease of understanding
 
 	if ll.tail == nil {
 		ll.head = newTail
@@ -51,6 +61,11 @@ func (ll *LinkedList) PopFront() {
 		return
 	}
 
+	// you can remove this condition using dummy
+	// nodes, for this you can ask the AI to
+	// rewrite this code using dummy nodes, but
+	// this solution was written for ease of understanding
+
 	if ll.head.next == nil {
 		ll.head = nil
 		ll.tail = nil
@@ -66,6 +81,11 @@ func (ll *LinkedList) PopBack() {
 	if ll.tail == nil {
 		return
 	}
+
+	// you can remove this condition using dummy
+	// nodes, for this you can ask the AI to
+	// rewrite this code using dummy nodes, but
+	// this solution was written for ease of understanding
 
 	if ll.tail.prev == nil {
 		ll.head = nil
